@@ -26,5 +26,5 @@
   * [[Using Jetbrains Rider|Updating-the-MDK2-Nuget-packages-using-Jetbrains-Rider]]
 
 ## 4. Platform Support
-* [[Running MDK² on Linux (functional, but unsupported|Running-MDK-on-Linux-(functional,-but-unsupported)])]
+* [[Running MDK² on Linux (functional, but unsupported|Running-MDK-on-Linux-(functional,-but-unsupported))]]
 
